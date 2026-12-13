@@ -1,8 +1,8 @@
 # Lantern of the Sunken Atrium
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--maze--game-8a5a1d)](https://make.fun/c/best-maze-game-20261212-1200)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![play](https://img.shields.io/badge/play-static%20HTML-blue)](game/index.html)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/0xsolsepatu/makefun-best-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/0xsolsepatu/makefun-best-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 Entry for the make.fun competition **Make the best maze game**:
 https://make.fun/c/best-maze-game-20261212-1200
