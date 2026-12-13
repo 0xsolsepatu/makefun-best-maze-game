@@ -7,6 +7,10 @@
 Entry for the make.fun competition **Make the best maze game**:
 https://make.fun/c/best-maze-game-20261212-1200
 
+![Lantern of the Sunken Atrium — cover](screenshots/1-cover.jpg)
+
+![Exploring the flooded halls by lantern light](screenshots/3-deep.jpg)
+
 Three flooded halls sleep below the city. Carry your lantern through each
 maze, gather every sun shard to unbar the EXIT gate, and slip past the
 sentries — a touch costs +5 seconds. Your map fills in as you walk; flares

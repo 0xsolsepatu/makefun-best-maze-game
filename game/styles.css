@@ -9,7 +9,15 @@ body {
   background:
     radial-gradient(900px 520px at 50% 38%, #17353a 0%, #0b1d21 55%, #050d0f 100%);
 }
-#stage { width: min(1280px, 100vw); padding: 0; }
+#stage { width: min(1280px, 100vw); padding: 0; position: relative; }
+#stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: 14px;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 62%, rgba(2, 8, 10, 0.38) 100%);
+}
 #game {
   display: block;
   width: 100%;

@@ -210,6 +210,8 @@ function drawShard(ctx, state, shard, camX, camY, now) {
   ctx.fillStyle = "#aef4ff";
   ctx.strokeStyle = "#ffffff";
   ctx.lineWidth = 1.6;
+  ctx.shadowColor = "rgba(125, 240, 255, 0.9)";
+  ctx.shadowBlur = 16;
   ctx.beginPath();
   ctx.moveTo(px, py - 15);
   ctx.lineTo(px + 10, py);
@@ -218,6 +220,7 @@ function drawShard(ctx, state, shard, camX, camY, now) {
   ctx.closePath();
   ctx.fill();
   ctx.stroke();
+  ctx.shadowBlur = 0;
 }
 
 function drawSentry(ctx, sentry, camX, camY, now) {
@@ -302,8 +305,11 @@ function drawKeeper(ctx, state, camX, camY, now) {
   roundRect(ctx, lx - 6, ly - 8, 12, 16, 3);
   ctx.stroke();
   ctx.fillStyle = "#ffe9a8";
+  ctx.shadowColor = "rgba(255, 205, 110, 0.95)";
+  ctx.shadowBlur = 18;
   roundRect(ctx, lx - 4, ly - 5, 8, 10, 2);
   ctx.fill();
+  ctx.shadowBlur = 0;
 }
 
 function drawDarkness(ctx, state, camX, camY) {
